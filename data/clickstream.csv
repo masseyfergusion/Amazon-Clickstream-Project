@@ -1,0 +1,12 @@
+User,Page,Time,Action
+U1,Home,2,View
+U1,Electronics,5,Click
+U1,Headphones,7,AddToCart
+U1,Exit,1,Leave
+U2,Home,1,View
+U2,Mobile,6,Buy
+U3,Home,1,View
+U3,Shoes,2,Exit
+U4,Home,2,View
+U4,Electronics,4,Click
+U4,Headphones,6,Buy
